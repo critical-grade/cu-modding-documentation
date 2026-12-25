@@ -1,0 +1,18 @@
+# Decompiled game source & binaries (do not publish)
+src/
+*.dll
+*.exe
+*.pdb
+*.csproj
+*.sln
+
+# Python & editor noise
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Optional: keep the generator script if you want, or ignore raw output if copying to index.html
+wiki.html
